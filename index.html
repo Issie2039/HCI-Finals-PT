@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Data Structures Visually</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">DSA Visual</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#data-structures">Data Structures</a></li>
+                <li><a href="#algorithms">Algorithms</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Startup Page / Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Master Data Structures Visually</h1>
+            <p class="hero-subtitle animate-fade-in-delay">Step-by-step animations, real-world examples, and hands-on practice — all in one place.</p>
+            <div class="cta-buttons animate-fade-in-delay-2">
+                <a href="#data-structures" class="btn btn-primary">Start Learning</a>
+                <a href="#algorithms" class="btn btn-secondary">Explore Algorithms</a>
+            </div>
+        </div>
+        <div class="hero-animation">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition Section -->
+    <section class="value-prop">
+        <div class="container">
+            <h2 class="section-title">Why This Matters</h2>
+            <p class="value-text">Data structures are the backbone of programming. Our tool helps you understand them with clarity.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Interactive Learning</h3>
+                    <p>Visualize linked lists, trees, graphs, and sorting in real time with step-by-step animations.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Accessible Design</h3>
+                    <p>Works on both mobile and desktop, optimized for students and self-learners.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Hands-On Practice</h3>
+                    <p>Learn by doing with interactive examples and real-world applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Structures Section -->
+    <section id="data-structures" class="section">
+        <div class="container">
+            <h2 class="section-title">Data Structures</h2>
+            <p class="section-subtitle">Explore fundamental data structures with interactive visualizations</p>
+            
+            <div class="ds-grid">
+                <div class="ds-card" data-ds="linked-list">
+                    <h3>Linked List</h3>
+                    <p>Visualize insertion, deletion, and traversal operations</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+                <div class="ds-card" data-ds="tree">
+                    <h3>Binary Tree</h3>
+                    <p>Explore tree traversals and operations</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+                <div class="ds-card" data-ds="graph">
+                    <h3>Graph</h3>
+                    <p>Understand graph algorithms and representations</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+                <div class="ds-card" data-ds="stack">
+                    <h3>Stack</h3>
+                    <p>Learn LIFO operations with animations</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+                <div class="ds-card" data-ds="queue">
+                    <h3>Queue</h3>
+                    <p>Master FIFO operations visually</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+                <div class="ds-card" data-ds="hash-table">
+                    <h3>Hash Table</h3>
+                    <p>See how hashing and collision resolution work</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Algorithms Section -->
+    <section id="algorithms" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Algorithms</h2>
+            <p class="section-subtitle">Master sorting and graph algorithms with step-by-step animations</p>
+            
+            <div class="algo-grid">
+                <div class="algo-card" data-algo="bubble-sort">
+                    <h3>Bubble Sort</h3>
+                    <p>Watch elements bubble up to their correct positions</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+                <div class="algo-card" data-algo="quick-sort">
+                    <h3>Quick Sort</h3>
+                    <p>Understand the divide and conquer approach</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+                <div class="algo-card" data-algo="merge-sort">
+                    <h3>Merge Sort</h3>
+                    <p>See how merging creates sorted arrays</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+                <div class="algo-card" data-algo="dfs">
+                    <h3>Depth-First Search</h3>
+                    <p>Explore graphs using DFS traversal</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+                <div class="algo-card" data-algo="bfs">
+                    <h3>Breadth-First Search</h3>
+                    <p>Learn level-order traversal with BFS</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+                <div class="algo-card" data-algo="dijkstra">
+                    <h3>Dijkstra's Algorithm</h3>
+                    <p>Find shortest paths in weighted graphs</p>
+                    <button class="btn-card">Visualize</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visualization Modal -->
+    <div id="visualization-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="visualization-container"></div>
+            <div class="controls">
+                <button id="play-pause-btn" class="control-btn">Play</button>
+                <button id="reset-btn" class="control-btn">Reset</button>
+                <button id="step-btn" class="control-btn">Step</button>
+                <input type="range" id="speed-slider" min="1" max="10" value="5" class="speed-slider">
+                <label for="speed-slider">Speed</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#documentation">Documentation</a></li>
+                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <p class="footer-encouragement">Keep exploring — every algorithm you master brings you closer to becoming a better programmer.</p>
+            <p class="footer-copyright">&copy; UMITEN WORKS 2025 DSA Visual. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
